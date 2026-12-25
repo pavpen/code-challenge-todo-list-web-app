@@ -1,5 +1,11 @@
 # To-do List Demo
 
+> [!WARNING]
+> This repository has been archived.  It's read-only, and will not receive security
+> scans, or updates.
+>
+> Since it's demo code for evaluation, there's little value in continued maintenance.
+
 This is an implementation of a coding challenge for a Web application that
 provides a to-do list.
 
